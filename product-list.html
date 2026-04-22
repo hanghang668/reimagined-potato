@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>商品列表 - 萌宠优选</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=PingFang+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-left">
+                <div class="logo">
+                    <i class="fas fa-paw"></i>
+                    <span>萌宠优选</span>
+                </div>
+            </div>
+            <nav class="header-nav">
+                <a href="index.html">首页</a>
+                <a href="product-list.html?type=dog" class="active">汪星人</a>
+                <a href="product-list.html?type=cat">喵星人</a>
+                <a href="product-list.html?type=exotic">小众异宠</a>
+                <a href="community.html">宠物社区</a>
+                <a href="pet-profile.html">宠物档案</a>
+            </nav>
+            <div class="header-right">
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="搜索商品，如：化毛膏、狗粮...">
+                    <button id="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="header-icons">
+                    <a href="#" class="icon-btn" id="cart-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">3</span>
+                    </a>
+                    <a href="#" class="icon-btn" id="profile-btn">
+                        <i class="fas fa-user"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="breadcrumb">
+        <div class="container">
+            <a href="index.html">首页</a> > <a href="product-list.html">商品列表</a> > 汪星人用品
+        </div>
+    </section>
+
+    <section class="product-list-section">
+        <div class="container">
+            <div class="filter-sidebar">
+                <div class="filter-section">
+                    <h3>宠物类型</h3>
+                    <div class="filter-options">
+                        <label><input type="checkbox" checked> 狗狗</label>
+                        <label><input type="checkbox"> 猫咪</label>
+                        <label><input type="checkbox"> 水族</label>
+                        <label><input type="checkbox"> 仓鼠</label>
+                        <label><input type="checkbox"> 爬行类</label>
+                    </div>
+                </div>
+                <div class="filter-section">
+                    <h3>年龄阶段</h3>
+                    <div class="filter-options">
+                        <label><input type="checkbox"> 幼宠</label>
+                        <label><input type="checkbox"> 成宠</label>
+                        <label><input type="checkbox"> 老年宠</label>
+                    </div>
+                </div>
+                <div class="filter-section">
+                    <h3>价格区间</h3>
+                    <div class="price-range">
+                        <input type="range" id="price-min" min="0" max="1000" value="0">
+                        <input type="range" id="price-max" min="0" max="1000" value="500">
+                        <div class="price-display">¥0 - ¥500</div>
+                    </div>
+                </div>
+                <div class="filter-section">
+                    <h3>商品分类</h3>
+                    <div class="filter-options">
+                        <label><input type="checkbox"> 主粮</label>
+                        <label><input type="checkbox"> 零食</label>
+                        <label><input type="checkbox"> 玩具</label>
+                        <label><input type="checkbox"> 洗护</label>
+                        <label><input type="checkbox"> 用品</label>
+                        <label><input type="checkbox"> 智能设备</label>
+                    </div>
+                </div>
+                <div class="filter-section">
+                    <h3>品牌</h3>
+                    <div class="filter-options">
+                        <label><input type="checkbox"> 皇家</label>
+                        <label><input type="checkbox"> 渴望</label>
+                        <label><input type="checkbox"> 爱肯拿</label>
+                        <label><input type="checkbox"> 比瑞吉</label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-main">
+                <div class="sort-bar">
+                    <div class="sort-options">
+                        <button class="sort-btn active">综合排序</button>
+                        <button class="sort-btn">销量优先</button>
+                        <button class="sort-btn">价格从低到高</button>
+                        <button class="sort-btn">价格从高到低</button>
+                    </div>
+                    <div class="view-options">
+                        <button class="view-btn active" id="grid-view"><i class="fas fa-th-large"></i></button>
+                        <button class="view-btn" id="list-view"><i class="fas fa-list"></i></button>
+                    </div>
+                </div>
+
+                <div class="product-grid">
+                    <div class="product-card" data-id="1">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1588467732112-3164714d5294?w=300&h=300&fit=crop" alt="优质狗粮">
+                            <span class="product-badge">热销</span>
+                        </div>
+                        <div class="product-info">
+                            <h3>皇家犬粮 成犬全价粮</h3>
+                            <p class="product-spec">支持订阅配送</p>
+                            <div class="product-tags">
+                                <span class="tag">天然成分</span>
+                                <span class="tag">营养均衡</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">¥299</span>
+                                <span class="original-price">¥359</span>
+                            </div>
+                            <button class="add-cart-btn" onclick="openProductDetail(1)">查看详情</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-id="2">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=300&h=300&fit=crop" alt="牵引绳">
+                        </div>
+                        <div class="product-info">
+                            <h3>真皮牵引绳套装</h3>
+                            <p class="product-spec">S/M/L 多尺寸可选</p>
+                            <div class="product-tags">
+                                <span class="tag">真皮材质</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">¥159</span>
+                                <span class="original-price">¥199</span>
+                            </div>
+                            <button class="add-cart-btn" onclick="openProductDetail(2)">查看详情</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-id="3">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1534361960057-19889db9621e?w=300&h=300&fit=crop" alt="磨牙玩具">
+                            <span class="product-badge new">新品</span>
+                        </div>
+                        <div class="product-info">
+                            <h3>耐咬橡胶磨牙玩具</h3>
+                            <p class="product-spec">适合中大型犬</p>
+                            <div class="product-tags">
+                                <span class="tag">天然橡胶</span>
+                                <span class="tag">安全无毒</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">¥69</span>
+                                <span class="original-price">¥89</span>
+                            </div>
+                            <button class="add-cart-btn" onclick="openProductDetail(3)">查看详情</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-id="4">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?w=300&h=300&fit=crop" alt="洗护用品">
+                        </div>
+                        <div class="product-info">
+                            <h3>宠物专用沐浴露套装</h3>
+                            <p class="product-spec">500ml × 2瓶</p>
+                            <div class="product-tags">
+                                <span class="tag">温和配方</span>
+                                <span class="tag">持久留香</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">¥89</span>
+                                <span class="original-price">¥119</span>
+                            </div>
+                            <button class="add-cart-btn" onclick="openProductDetail(4)">查看详情</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-id="5">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1571877227200-3f5e32028323?w=300&h=300&fit=crop" alt="智能饮水机">
+                            <span class="product-badge subscribe">订阅</span>
+                        </div>
+                        <div class="product-info">
+                            <h3>智能宠物饮水机</h3>
+                            <p class="product-spec">自动循环 静音设计</p>
+                            <div class="product-tags">
+                                <span class="tag">智能设备</span>
+                                <span class="tag">健康饮水</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">¥299</span>
+                                <span class="original-price">¥399</span>
+                            </div>
+                            <button class="add-cart-btn" onclick="openProductDetail(5)">查看详情</button>
+                        </div>
+                    </div>
+                    <div class="product-card" data-id="6">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1571877227146-bcf4e8603342?w=300&h=300&fit=crop" alt="狗窝">
+                        </div>
+                        <div class="product-info">
+                            <h3>四季通用宠物窝</h3>
+                            <p class="product-spec">可拆洗 多尺寸</p>
+                            <div class="product-tags">
+                                <span class="tag">舒适保暖</span>
+                            </div>
+                            <div class="product-price">
+                                <span class="price">¥199</span>
+                                <span class="original-price">¥259</span>
+                            </div>
+                            <button class="add-cart-btn" onclick="openProductDetail(6)">查看详情</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pagination">
+                    <button class="page-btn prev"><i class="fas fa-chevron-left"></i></button>
+                    <button class="page-btn active">1</button>
+                    <button class="page-btn">2</button>
+                    <button class="page-btn">3</button>
+                    <button class="page-btn">4</button>
+                    <button class="page-btn">5</button>
+                    <button class="page-btn next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>关于我们</h3>
+                    <p>萌宠优选致力于为宠物家长提供优质、安全的宠物用品，让每一位毛孩子都能健康快乐成长。</p>
+                </div>
+                <div class="footer-section">
+                    <h3>客服支持</h3>
+                    <ul>
+                        <li><a href="#">帮助中心</a></li>
+                        <li><a href="#">退换货政策</a></li>
+                        <li><a href="#">配送说明</a></li>
+                        <li><a href="#">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>关注我们</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-qq"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>商家入驻</h3>
+                    <p>欢迎优质宠物用品商家入驻平台</p>
+                    <a href="admin.html" class="btn btn-outline">入驻申请</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 萌宠优选 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>购物车</h3>
+            <button class="close-cart" id="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items">
+            <div class="cart-item">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=80&h=80&fit=crop" alt="皇家犬粮">
+                <div class="cart-item-info">
+                    <h4>皇家犬粮 成犬全价粮</h4>
+                    <p>10kg</p>
+                    <span class="cart-price">¥299</span>
+                </div>
+                <div class="cart-item-controls">
+                    <button class="qty-btn">-</button>
+                    <span class="qty">2</span>
+                    <button class="qty-btn">+</button>
+                </div>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>合计:</span>
+                <span class="total-price">¥598</span>
+            </div>
+            <button class="btn btn-primary checkout-btn">去结算</button>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

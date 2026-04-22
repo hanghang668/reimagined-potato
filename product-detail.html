@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>商品详情 - 萌宠优选</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=PingFang+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-left">
+                <div class="logo">
+                    <i class="fas fa-paw"></i>
+                    <span>萌宠优选</span>
+                </div>
+            </div>
+            <nav class="header-nav">
+                <a href="index.html">首页</a>
+                <a href="product-list.html?type=dog">汪星人</a>
+                <a href="product-list.html?type=cat">喵星人</a>
+                <a href="product-list.html?type=exotic">小众异宠</a>
+                <a href="community.html">宠物社区</a>
+                <a href="pet-profile.html">宠物档案</a>
+            </nav>
+            <div class="header-right">
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="搜索商品，如：化毛膏、狗粮...">
+                    <button id="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="header-icons">
+                    <a href="#" class="icon-btn" id="cart-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">3</span>
+                    </a>
+                    <a href="#" class="icon-btn" id="profile-btn">
+                        <i class="fas fa-user"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="breadcrumb">
+        <div class="container">
+            <a href="index.html">首页</a> > <a href="product-list.html">商品列表</a> > 皇家犬粮 成犬全价粮
+        </div>
+    </section>
+
+    <section class="product-detail-section">
+        <div class="container">
+            <div class="product-detail-content">
+                <div class="product-images">
+                    <div class="main-image">
+                        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500&h=500&fit=crop" alt="商品主图">
+                    </div>
+                    <div class="thumbnails">
+                        <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=100&h=100&fit=crop" alt="缩略图1" class="active">
+                        <img src="https://images.unsplash.com/photo-1534361960057-19889db9621e?w=100&h=100&fit=crop" alt="缩略图2">
+                        <img src="https://images.unsplash.com/photo-1571877227200-3f5e32028323?w=100&h=100&fit=crop" alt="缩略图3">
+                    </div>
+                </div>
+
+                <div class="product-info-detail">
+                    <div class="product-title-section">
+                        <h1>皇家犬粮 成犬全价粮</h1>
+                        <div class="product-rating">
+                            <div class="stars">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span>4.9分</span>
+                            <span class="review-count">(1258条评价)</span>
+                        </div>
+                    </div>
+
+                    <div class="price-section">
+                        <div class="current-price">¥299</div>
+                        <div class="original-price">¥359</div>
+                        <div class="discount-tag">限时优惠 立省60元</div>
+                    </div>
+
+                    <div class="subscribe-option">
+                        <label class="subscribe-checkbox">
+                            <input type="checkbox" id="subscribe-check">
+                            <span>订阅配送 每30天自动发货</span>
+                            <span class="subscribe-discount">享额外9折</span>
+                        </label>
+                    </div>
+
+                    <div class="sku-section">
+                        <div class="sku-row">
+                            <span class="sku-label">规格</span>
+                            <div class="sku-options">
+                                <button class="sku-btn active">1kg</button>
+                                <button class="sku-btn">5kg</button>
+                                <button class="sku-btn">10kg</button>
+                            </div>
+                        </div>
+                        <div class="sku-row">
+                            <span class="sku-label">适用阶段</span>
+                            <div class="sku-options">
+                                <button class="sku-btn">幼犬</button>
+                                <button class="sku-btn active">成犬</button>
+                                <button class="sku-btn">老年犬</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="quantity-section">
+                        <span class="qty-label">数量</span>
+                        <div class="quantity-control">
+                            <button class="qty-btn">-</button>
+                            <span class="qty-value">1</span>
+                            <button class="qty-btn">+</button>
+                        </div>
+                    </div>
+
+                    <div class="stock-info">
+                        <i class="fas fa-check-circle"></i>
+                        <span>库存充足，预计24小时内发货</span>
+                    </div>
+
+                    <div class="action-buttons">
+                        <button class="btn btn-primary add-cart-btn-lg">加入购物车</button>
+                        <button class="btn btn-secondary buy-now-btn">立即购买</button>
+                    </div>
+
+                    <div class="service-tags">
+                        <span class="service-tag"><i class="fas fa-truck"></i> 包邮</span>
+                        <span class="service-tag"><i class="fas fa-shield-alt"></i> 正品保障</span>
+                        <span class="service-tag"><i class="fas fa-clock"></i> 7天无理由</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-tabs">
+                <div class="tab-nav">
+                    <button class="tab-btn active" data-tab="detail">商品详情</button>
+                    <button class="tab-btn" data-tab="params">规格参数</button>
+                    <button class="tab-btn" data-tab="reviews">用户评价</button>
+                    <button class="tab-btn" data-tab="nutrition">营养成分</button>
+                </div>
+
+                <div class="tab-content">
+                    <div class="tab-pane active" id="detail">
+                        <div class="detail-content">
+                            <h3>产品介绍</h3>
+                            <p>皇家成犬全价粮采用高品质原料，科学配方，为您的爱犬提供全面均衡的营养。富含优质蛋白质、Omega-3脂肪酸和多种维生素矿物质，帮助维持狗狗健康活力。</p>
+                            <h3>产品特点</h3>
+                            <ul>
+                                <li>精选优质肉类原料，易消化吸收</li>
+                                <li>添加Omega-3/Omega-6脂肪酸，促进皮肤健康</li>
+                                <li>天然膳食纤维，维护肠道健康</li>
+                                <li>科学钙磷比例，保护骨骼关节</li>
+                                <li>抗氧化配方，增强免疫力</li>
+                            </ul>
+                            <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=800&h=450&fit=crop" alt="产品详情图">
+                        </div>
+                    </div>
+
+                    <div class="tab-pane" id="params">
+                        <table class="params-table">
+                            <tr><td>品牌</td><td>皇家</td></tr>
+                            <tr><td>适用品种</td><td>全品种犬</td></tr>
+                            <tr><td>适用年龄</td><td>1-7岁成犬</td></tr>
+                            <tr><td>净含量</td><td>1kg/5kg/10kg</td></tr>
+                            <tr><td>蛋白质含量</td><td>≥28%</td></tr>
+                            <tr><td>脂肪含量</td><td>≥15%</td></tr>
+                            <tr><td>粗纤维</td><td>≤4%</td></tr>
+                            <tr><td>水分</td><td>≤10%</td></tr>
+                            <tr><td>保质期</td><td>18个月</td></tr>
+                            <tr><td>产地</td><td>法国</td></tr>
+                        </table>
+                    </div>
+
+                    <div class="tab-pane" id="reviews">
+                        <div class="review-list">
+                            <div class="review-item">
+                                <div class="review-header">
+                                    <span class="reviewer">旺财家长</span>
+                                    <div class="review-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                                <p class="review-content">狗狗很爱吃，吃完毛发变得很亮，体重也维持得很好。已经回购很多次了，推荐！</p>
+                                <span class="review-date">2024-01-10</span>
+                            </div>
+                            <div class="review-item">
+                                <div class="review-header">
+                                    <span class="reviewer">球球妈</span>
+                                    <div class="review-stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                </div>
+                                <p class="review-content">第一次购买，包装很精美，生产日期新鲜。狗狗挑食，但这款粮吃得很香！</p>
+                                <span class="review-date">2024-01-08</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-pane" id="nutrition">
+                        <div class="nutrition-content">
+                            <h3>营养成分表</h3>
+                            <div class="nutrition-chart">
+                                <div class="nutrition-item">
+                                    <div class="nutrition-bar" style="width: 70%;">蛋白质 28%</div>
+                                </div>
+                                <div class="nutrition-item">
+                                    <div class="nutrition-bar" style="width: 40%;">脂肪 15%</div>
+                                </div>
+                                <div class="nutrition-item">
+                                    <div class="nutrition-bar" style="width: 15%;">粗纤维 4%</div>
+                                </div>
+                                <div class="nutrition-item">
+                                    <div class="nutrition-bar" style="width: 25%;">水分 10%</div>
+                                </div>
+                            </div>
+                            <h3>添加剂信息</h3>
+                            <p>本产品不含人工色素、香精、防腐剂，所有添加剂均符合国家食品安全标准。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>关于我们</h3>
+                    <p>萌宠优选致力于为宠物家长提供优质、安全的宠物用品，让每一位毛孩子都能健康快乐成长。</p>
+                </div>
+                <div class="footer-section">
+                    <h3>客服支持</h3>
+                    <ul>
+                        <li><a href="#">帮助中心</a></li>
+                        <li><a href="#">退换货政策</a></li>
+                        <li><a href="#">配送说明</a></li>
+                        <li><a href="#">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>关注我们</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-qq"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>商家入驻</h3>
+                    <p>欢迎优质宠物用品商家入驻平台</p>
+                    <a href="admin.html" class="btn btn-outline">入驻申请</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 萌宠优选 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>购物车</h3>
+            <button class="close-cart" id="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items">
+            <div class="cart-item">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=80&h=80&fit=crop" alt="皇家犬粮">
+                <div class="cart-item-info">
+                    <h4>皇家犬粮 成犬全价粮</h4>
+                    <p>10kg</p>
+                    <span class="cart-price">¥299</span>
+                </div>
+                <div class="cart-item-controls">
+                    <button class="qty-btn">-</button>
+                    <span class="qty">2</span>
+                    <button class="qty-btn">+</button>
+                </div>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>合计:</span>
+                <span class="total-price">¥598</span>
+            </div>
+            <button class="btn btn-primary checkout-btn">去结算</button>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

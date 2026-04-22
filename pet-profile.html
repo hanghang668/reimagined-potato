@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>宠物档案 - 萌宠优选</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=PingFang+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-left">
+                <div class="logo">
+                    <i class="fas fa-paw"></i>
+                    <span>萌宠优选</span>
+                </div>
+            </div>
+            <nav class="header-nav">
+                <a href="index.html">首页</a>
+                <a href="product-list.html?type=dog">汪星人</a>
+                <a href="product-list.html?type=cat">喵星人</a>
+                <a href="product-list.html?type=exotic">小众异宠</a>
+                <a href="community.html">宠物社区</a>
+                <a href="pet-profile.html" class="active">宠物档案</a>
+            </nav>
+            <div class="header-right">
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="搜索商品，如：化毛膏、狗粮...">
+                    <button id="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="header-icons">
+                    <a href="#" class="icon-btn" id="cart-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">3</span>
+                    </a>
+                    <a href="#" class="icon-btn" id="profile-btn">
+                        <i class="fas fa-user"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="breadcrumb">
+        <div class="container">
+            <a href="index.html">首页</a> > <a href="pet-profile.html">宠物档案</a>
+        </div>
+    </section>
+
+    <section class="pet-profile-section">
+        <div class="container">
+            <div class="profile-header">
+                <h1>我的宠物档案</h1>
+                <p>记录宠物成长，获取专属推荐</p>
+            </div>
+
+            <div class="pet-list">
+                <div class="pet-card">
+                    <div class="pet-avatar">
+                        <img src="https://images.unsplash.com/photo-1521051704729-793026986605?w=120&h=120&fit=crop" alt="宠物头像">
+                        <button class="edit-avatar-btn"><i class="fas fa-camera"></i></button>
+                    </div>
+                    <div class="pet-info">
+                        <div class="pet-name-row">
+                            <h3>旺财</h3>
+                            <span class="pet-type">狗狗</span>
+                        </div>
+                        <div class="pet-details">
+                            <span class="detail-item">
+                                <i class="fas fa-birthday-cake"></i>
+                                2022-06-15 (2岁)
+                            </span>
+                            <span class="detail-item">
+                                <i class="fas fa-weight"></i>
+                                25kg
+                            </span>
+                            <span class="detail-item">
+                                <i class="fas fa-paw-print"></i>
+                                金毛寻回犬
+                            </span>
+                        </div>
+                        <div class="pet-tags">
+                            <span class="tag">已绝育</span>
+                            <span class="tag">已驱虫</span>
+                        </div>
+                    </div>
+                    <div class="pet-actions">
+                        <button class="action-btn edit-btn"><i class="fas fa-edit"></i> 编辑</button>
+                        <button class="action-btn delete-btn"><i class="fas fa-trash"></i> 删除</button>
+                    </div>
+                </div>
+
+                <div class="pet-card">
+                    <div class="pet-avatar">
+                        <img src="https://images.unsplash.com/photo-1529778873920-4da4926a72c2?w=120&h=120&fit=crop" alt="宠物头像">
+                        <button class="edit-avatar-btn"><i class="fas fa-camera"></i></button>
+                    </div>
+                    <div class="pet-info">
+                        <div class="pet-name-row">
+                            <h3>橘子</h3>
+                            <span class="pet-type">猫咪</span>
+                        </div>
+                        <div class="pet-details">
+                            <span class="detail-item">
+                                <i class="fas fa-birthday-cake"></i>
+                                2023-03-01 (1岁)
+                            </span>
+                            <span class="detail-item">
+                                <i class="fas fa-weight"></i>
+                                4.5kg
+                            </span>
+                            <span class="detail-item">
+                                <i class="fas fa-paw-print"></i>
+                                橘猫
+                            </span>
+                        </div>
+                        <div class="pet-tags">
+                            <span class="tag">已绝育</span>
+                            <span class="tag">已免疫</span>
+                        </div>
+                    </div>
+                    <div class="pet-actions">
+                        <button class="action-btn edit-btn"><i class="fas fa-edit"></i> 编辑</button>
+                        <button class="action-btn delete-btn"><i class="fas fa-trash"></i> 删除</button>
+                    </div>
+                </div>
+
+                <div class="add-pet-card">
+                    <button class="add-pet-btn">
+                        <i class="fas fa-plus"></i>
+                        <span>添加新宠物</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="section-divider">
+                <h2>适龄推荐商品</h2>
+                <p>根据宠物年龄和品种，为您推荐适合的商品</p>
+            </div>
+
+            <div class="recommendation-section">
+                <div class="rec-category">
+                    <h3><i class="fas fa-dog"></i> 为旺财推荐 (2岁成犬)</h3>
+                    <div class="rec-product-grid">
+                        <div class="rec-product-card">
+                            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=180&h=180&fit=crop" alt="成犬粮">
+                            <h4>皇家成犬全价粮</h4>
+                            <p>适合1-7岁成犬</p>
+                            <span class="rec-price">¥299</span>
+                            <button class="add-cart-btn">加入购物车</button>
+                        </div>
+                        <div class="rec-product-card">
+                            <img src="https://images.unsplash.com/photo-1534361960057-19889db9621e?w=180&h=180&fit=crop" alt="磨牙玩具">
+                            <h4>耐咬橡胶磨牙玩具</h4>
+                            <p>适合中大型犬</p>
+                            <span class="rec-price">¥69</span>
+                            <button class="add-cart-btn">加入购物车</button>
+                        </div>
+                        <div class="rec-product-card">
+                            <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=180&h=180&fit=crop" alt="关节保健品">
+                            <h4>关节保健营养膏</h4>
+                            <p>维护关节健康</p>
+                            <span class="rec-price">¥128</span>
+                            <button class="add-cart-btn">加入购物车</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="rec-category">
+                    <h3><i class="fas fa-cat"></i> 为橘子推荐 (1岁成猫)</h3>
+                    <div class="rec-product-grid">
+                        <div class="rec-product-card">
+                            <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=180&h=180&fit=crop" alt="猫粮">
+                            <h4>渴望鸡肉猫粮</h4>
+                            <p>高蛋白无谷配方</p>
+                            <span class="rec-price">¥499</span>
+                            <button class="add-cart-btn">加入购物车</button>
+                        </div>
+                        <div class="rec-product-card">
+                            <img src="https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?w=180&h=180&fit=crop" alt="化毛膏">
+                            <h4>化毛营养膏</h4>
+                            <p>帮助排出毛球</p>
+                            <span class="rec-price">¥58</span>
+                            <button class="add-cart-btn">加入购物车</button>
+                        </div>
+                        <div class="rec-product-card">
+                            <img src="https://images.unsplash.com/photo-1571877227146-bcf4e8603342?w=180&h=180&fit=crop" alt="猫抓板">
+                            <h4>瓦楞纸猫抓板</h4>
+                            <p>保护家具必备</p>
+                            <span class="rec-price">¥35</span>
+                            <button class="add-cart-btn">加入购物车</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="birthday-section">
+                <div class="birthday-card">
+                    <i class="fas fa-gift"></i>
+                    <div class="birthday-content">
+                        <h3>宠物生日提醒</h3>
+                        <p>旺财的生日还有 <span class="countdown">45</span> 天！生日月可领取专属优惠券</p>
+                    </div>
+                    <button class="btn btn-primary">查看生日福利</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>关于我们</h3>
+                    <p>萌宠优选致力于为宠物家长提供优质、安全的宠物用品，让每一位毛孩子都能健康快乐成长。</p>
+                </div>
+                <div class="footer-section">
+                    <h3>客服支持</h3>
+                    <ul>
+                        <li><a href="#">帮助中心</a></li>
+                        <li><a href="#">退换货政策</a></li>
+                        <li><a href="#">配送说明</a></li>
+                        <li><a href="#">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>关注我们</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-qq"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>商家入驻</h3>
+                    <p>欢迎优质宠物用品商家入驻平台</p>
+                    <a href="admin.html" class="btn btn-outline">入驻申请</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 萌宠优选 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="add-pet-modal" id="add-pet-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>添加新宠物</h3>
+                <button class="close-modal" id="close-add-pet"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="modal-body">
+                <form id="add-pet-form">
+                    <div class="form-group">
+                        <label>宠物名称</label>
+                        <input type="text" placeholder="请输入宠物名字">
+                    </div>
+                    <div class="form-group">
+                        <label>宠物类型</label>
+                        <select>
+                            <option value="dog">狗狗</option>
+                            <option value="cat">猫咪</option>
+                            <option value="fish">水族</option>
+                            <option value="hamster">仓鼠</option>
+                            <option value="reptile">爬行类</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>品种</label>
+                        <input type="text" placeholder="如：金毛寻回犬">
+                    </div>
+                    <div class="form-group">
+                        <label>生日</label>
+                        <input type="date">
+                    </div>
+                    <div class="form-group">
+                        <label>体重 (kg)</label>
+                        <input type="number" placeholder="请输入体重">
+                    </div>
+                    <div class="form-group">
+                        <label>备注</label>
+                        <textarea placeholder="其他信息（选填）"></textarea>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="cancel-add-pet">取消</button>
+                <button class="btn btn-primary" id="submit-add-pet">确认添加</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>购物车</h3>
+            <button class="close-cart" id="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items">
+            <div class="cart-item">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=80&h=80&fit=crop" alt="皇家犬粮">
+                <div class="cart-item-info">
+                    <h4>皇家犬粮 成犬全价粮</h4>
+                    <p>10kg</p>
+                    <span class="cart-price">¥299</span>
+                </div>
+                <div class="cart-item-controls">
+                    <button class="qty-btn">-</button>
+                    <span class="qty">2</span>
+                    <button class="qty-btn">+</button>
+                </div>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>合计:</span>
+                <span class="total-price">¥598</span>
+            </div>
+            <button class="btn btn-primary checkout-btn">去结算</button>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

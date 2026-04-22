@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>宠物社区 - 萌宠优选</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=PingFang+SC:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header-left">
+                <div class="logo">
+                    <i class="fas fa-paw"></i>
+                    <span>萌宠优选</span>
+                </div>
+            </div>
+            <nav class="header-nav">
+                <a href="index.html">首页</a>
+                <a href="product-list.html?type=dog">汪星人</a>
+                <a href="product-list.html?type=cat">喵星人</a>
+                <a href="product-list.html?type=exotic">小众异宠</a>
+                <a href="community.html" class="active">宠物社区</a>
+                <a href="pet-profile.html">宠物档案</a>
+            </nav>
+            <div class="header-right">
+                <div class="search-box">
+                    <input type="text" id="search-input" placeholder="搜索商品，如：化毛膏、狗粮...">
+                    <button id="search-btn"><i class="fas fa-search"></i></button>
+                </div>
+                <div class="header-icons">
+                    <a href="#" class="icon-btn" id="cart-btn">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">3</span>
+                    </a>
+                    <a href="#" class="icon-btn" id="profile-btn">
+                        <i class="fas fa-user"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="community-header">
+        <div class="container">
+            <h1>宠物社区</h1>
+            <p>分享养宠心得，交流经验技巧</p>
+            <div class="community-stats">
+                <div class="stat-item">
+                    <span class="stat-value">12,580</span>
+                    <span class="stat-label">活跃用户</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">45,620</span>
+                    <span class="stat-label">帖子数</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-value">89,340</span>
+                    <span class="stat-label">评论数</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="community-content">
+        <div class="container">
+            <div class="community-sidebar">
+                <div class="side-section">
+                    <h3>热门话题</h3>
+                    <ul class="topic-list">
+                        <li><a href="#">#新手养猫指南</a></li>
+                        <li><a href="#">#狗狗训练技巧</a></li>
+                        <li><a href="#">#宠物健康科普</a></li>
+                        <li><a href="#">#萌宠日常</a></li>
+                        <li><a href="#">#宠物美容</a></li>
+                        <li><a href="#">#异宠饲养</a></li>
+                    </ul>
+                </div>
+                <div class="side-section">
+                    <h3>宠物百科</h3>
+                    <ul class="article-list">
+                        <li>
+                            <a href="#">
+                                <img src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=60&h=60&fit=crop" alt="文章缩略图">
+                                <div class="article-info">
+                                    <h4>新手养猫完全指南</h4>
+                                    <span>2024-01-15</span>
+                                </div>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <img src="https://images.unsplash.com/photo-1507146426996-ef05306b995a?w=60&h=60&fit=crop" alt="文章缩略图">
+                                <div class="article-info">
+                                    <h4>狗狗定点排便训练法</h4>
+                                    <span>2024-01-12</span>
+                                </div>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="side-section">
+                    <h3>在线兽医咨询</h3>
+                    <p>有养宠问题？随时咨询专业兽医</p>
+                    <button class="btn btn-primary" id="vet-chat-btn">立即咨询</button>
+                </div>
+            </div>
+
+            <div class="community-main">
+                <div class="post-filter">
+                    <button class="filter-btn active">全部</button>
+                    <button class="filter-btn">热门</button>
+                    <button class="filter-btn">最新</button>
+                    <button class="filter-btn">精华</button>
+                    <button class="btn btn-primary new-post-btn">
+                        <i class="fas fa-plus"></i> 发布动态
+                    </button>
+                </div>
+
+                <div class="post-list">
+                    <div class="post-card">
+                        <div class="post-header">
+                            <div class="poster-info">
+                                <img src="https://images.unsplash.com/photo-1521051704729-793026986605?w=50&h=50&fit=crop" alt="用户头像" class="poster-avatar">
+                                <div class="poster-detail">
+                                    <span class="poster-name">旺财家长</span>
+                                    <span class="post-time">2小时前</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <p>今天带旺财去公园玩，它开心得像个孩子！分享一下它的可爱瞬间~</p>
+                            <div class="post-images">
+                                <img src="https://images.unsplash.com/photo-1507146426996-ef05306b995a?w=150&h=150&fit=crop" alt="宠物图片">
+                                <img src="https://images.unsplash.com/photo-1521051704729-793026986605?w=150&h=150&fit=crop" alt="宠物图片">
+                                <img src="https://images.unsplash.com/photo-1517423440428-a5a00ad493e8?w=150&h=150&fit=crop" alt="宠物图片">
+                            </div>
+                            <div class="post-tags">
+                                <span class="tag">#萌宠日常</span>
+                                <span class="tag">#金毛</span>
+                            </div>
+                        </div>
+                        <div class="post-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i> <span>128</span></button>
+                            <button class="action-btn"><i class="fas fa-comment"></i> <span>25</span></button>
+                            <button class="action-btn"><i class="fas fa-share"></i> <span>分享</span></button>
+                        </div>
+                    </div>
+
+                    <div class="post-card">
+                        <div class="post-header">
+                            <div class="poster-info">
+                                <img src="https://images.unsplash.com/photo-1529778873920-4da4926a72c2?w=50&h=50&fit=crop" alt="用户头像" class="poster-avatar">
+                                <div class="poster-detail">
+                                    <span class="poster-name">橘子妈</span>
+                                    <span class="post-time">5小时前</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <p>求助！我家橘子最近总是软便，精神倒是很好，食欲也正常。有没有经验的家长给点建议？</p>
+                            <div class="post-tags">
+                                <span class="tag">#求助</span>
+                                <span class="tag">#猫咪健康</span>
+                            </div>
+                        </div>
+                        <div class="post-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i> <span>56</span></button>
+                            <button class="action-btn"><i class="fas fa-comment"></i> <span>18</span></button>
+                            <button class="action-btn"><i class="fas fa-share"></i> <span>分享</span></button>
+                        </div>
+                        <div class="post-comments">
+                            <div class="comment-item">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=40&h=40&fit=crop" alt="评论者头像" class="comment-avatar">
+                                <div class="comment-content">
+                                    <span class="commenter">萌宠兽医</span>
+                                    <p>您好，软便可能是饮食变化、肠道菌群失调或食物不耐受引起的。建议先观察饮食，可适当补充益生菌调理。如果持续超过3天，建议带猫咪去医院检查哦~</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="post-card">
+                        <div class="post-header">
+                            <div class="poster-info">
+                                <img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=50&h=50&fit=crop" alt="用户头像" class="poster-avatar">
+                                <div class="poster-detail">
+                                    <span class="poster-name">小仓鼠爱好者</span>
+                                    <span class="post-time">昨天</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <p>我家金丝熊布丁的新家布置完成！给大家看看~</p>
+                            <div class="post-images">
+                                <img src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=200&h=200&fit=crop" alt="仓鼠笼子">
+                            </div>
+                            <div class="post-tags">
+                                <span class="tag">#仓鼠</span>
+                                <span class="tag">#异宠</span>
+                            </div>
+                        </div>
+                        <div class="post-actions">
+                            <button class="action-btn"><i class="fas fa-heart"></i> <span>89</span></button>
+                            <button class="action-btn"><i class="fas fa-comment"></i> <span>12</span></button>
+                            <button class="action-btn"><i class="fas fa-share"></i> <span>分享</span></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pagination">
+                    <button class="page-btn prev"><i class="fas fa-chevron-left"></i></button>
+                    <button class="page-btn active">1</button>
+                    <button class="page-btn">2</button>
+                    <button class="page-btn">3</button>
+                    <button class="page-btn">4</button>
+                    <button class="page-btn">5</button>
+                    <button class="page-btn next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>关于我们</h3>
+                    <p>萌宠优选致力于为宠物家长提供优质、安全的宠物用品，让每一位毛孩子都能健康快乐成长。</p>
+                </div>
+                <div class="footer-section">
+                    <h3>客服支持</h3>
+                    <ul>
+                        <li><a href="#">帮助中心</a></li>
+                        <li><a href="#">退换货政策</a></li>
+                        <li><a href="#">配送说明</a></li>
+                        <li><a href="#">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>关注我们</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-weixin"></i></a>
+                        <a href="#"><i class="fab fa-weibo"></i></a>
+                        <a href="#"><i class="fab fa-qq"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>商家入驻</h3>
+                    <p>欢迎优质宠物用品商家入驻平台</p>
+                    <a href="admin.html" class="btn btn-outline">入驻申请</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 萌宠优选 版权所有</p>
+            </div>
+        </div>
+    </footer>
+
+    <div class="post-modal" id="post-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>发布动态</h3>
+                <button class="close-modal" id="close-post-modal"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="modal-body">
+                <form id="post-form">
+                    <div class="form-group">
+                        <textarea placeholder="分享你的养宠故事..." rows="4"></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>添加图片</label>
+                        <div class="upload-area">
+                            <i class="fas fa-image"></i>
+                            <span>点击或拖拽上传图片</span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>添加话题标签</label>
+                        <input type="text" placeholder="#话题名称">
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-secondary" id="cancel-post">取消</button>
+                <button class="btn btn-primary" id="submit-post">发布</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="vet-chat-modal" id="vet-chat-modal">
+        <div class="modal-content chat-modal">
+            <div class="modal-header">
+                <h3>在线兽医咨询</h3>
+                <button class="close-modal" id="close-vet-chat"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="chat-content">
+                <div class="chat-message vet-message">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=40&h=40&fit=crop" alt="兽医头像">
+                    <div class="message-content">
+                        <span class="sender">萌宠兽医</span>
+                        <p>您好！我是萌宠兽医，请问有什么可以帮助您的？</p>
+                    </div>
+                </div>
+            </div>
+            <div class="chat-input">
+                <input type="text" placeholder="输入您的问题...">
+                <button class="send-btn"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>购物车</h3>
+            <button class="close-cart" id="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items">
+            <div class="cart-item">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=80&h=80&fit=crop" alt="皇家犬粮">
+                <div class="cart-item-info">
+                    <h4>皇家犬粮 成犬全价粮</h4>
+                    <p>10kg</p>
+                    <span class="cart-price">¥299</span>
+                </div>
+                <div class="cart-item-controls">
+                    <button class="qty-btn">-</button>
+                    <span class="qty">2</span>
+                    <button class="qty-btn">+</button>
+                </div>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>合计:</span>
+                <span class="total-price">¥598</span>
+            </div>
+            <button class="btn btn-primary checkout-btn">去结算</button>
+        </div>
+    </div>
+
+    <div class="overlay" id="overlay"></div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
